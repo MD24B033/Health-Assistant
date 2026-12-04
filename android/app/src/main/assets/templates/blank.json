@@ -1,0 +1,13 @@
+{
+  "format": "health-timeline-setup",
+  "version": 1,
+  "name": "Blank",
+  "description": "No routine or habits. One evening reminder to log the day. Build everything yourself.",
+  "settings": {
+    "support.line": "If you feel unsafe, contact your local emergency number or a crisis helpline.",
+    "track.foodSpend": "false"
+  },
+  "reminders": [
+    { "id": "rem.log", "type": "log", "time": "21:00", "title": "Log today", "message": "Two minutes: how was the day?" }
+  ]
+}

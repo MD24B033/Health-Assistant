@@ -1,0 +1,12 @@
+{
+  "name": "health-timeline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal health tracker: local-first web app for laptop and Android, synced through a small server on the laptop.",
+  "main": "server/server.js",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node test/sync.test.js"
+  }
+}

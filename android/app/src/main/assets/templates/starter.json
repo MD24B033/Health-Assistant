@@ -1,0 +1,60 @@
+{
+  "format": "health-timeline-setup",
+  "version": 1,
+  "name": "Balanced starter",
+  "description": "A simple daily rhythm, basic habits, and gentle logging reminders. Edit anything later.",
+  "settings": {
+    "support.line": "If you feel unsafe, contact your local emergency number or a crisis helpline.",
+    "currency": "",
+    "track.foodSpend": "false"
+  },
+  "routine": [
+    { "id": "wake", "time": "07:00", "minutes": 15, "title": "Wake up", "detail": "Glass of water, then daylight. Phone stays away for the first 15 minutes.", "kind": "wake", "remind": false },
+    { "id": "move", "time": "07:15", "minutes": 30, "title": "Move", "detail": "Walk, run, or a short strength session.", "kind": "training", "days": "weekdays", "remind": true },
+    { "id": "breakfast", "time": "08:00", "minutes": 20, "title": "Breakfast", "detail": "Include some protein.", "kind": "meal" },
+    { "id": "focus-am", "time": "09:00", "minutes": 120, "title": "Focus block", "detail": "Hardest task first. Phone in another room.", "kind": "study", "days": "weekdays", "remind": true },
+    { "id": "lunch", "time": "13:00", "minutes": 40, "title": "Lunch and a short walk", "detail": "", "kind": "meal" },
+    { "id": "focus-pm", "time": "14:00", "minutes": 120, "title": "Focus block", "detail": "Second priority. Test yourself instead of re-reading.", "kind": "study", "days": "weekdays" },
+    { "id": "people", "time": "18:00", "minutes": 60, "title": "Time with people", "detail": "Call, meet, or do something together.", "kind": "rest" },
+    { "id": "dinner", "time": "19:30", "minutes": 40, "title": "Dinner", "detail": "", "kind": "meal" },
+    { "id": "winddown", "time": "22:00", "minutes": 30, "title": "Wind down", "detail": "Screens off, plan tomorrow's first task.", "kind": "rest", "remind": true },
+    { "id": "sleep", "time": "22:30", "minutes": 510, "title": "Lights out", "detail": "Aim for 7–9 hours.", "kind": "sleep" }
+  ],
+  "habits": [
+    { "id": "habit.water", "title": "Enough water", "detail": "About 2–3 L across the day." },
+    { "id": "habit.move", "title": "Moved for 20+ minutes", "detail": "Anything counts." },
+    { "id": "habit.outside", "title": "Daylight outside", "detail": "10+ minutes, ideally in the morning." },
+    { "id": "habit.people", "title": "Real conversation", "detail": "At least one proper talk with someone." },
+    { "id": "habit.screens", "title": "Screens off before bed", "detail": "30 minutes before sleep." }
+  ],
+  "counters": [
+    { "id": "daydreams", "label": "Daydream loop caught", "emoji": "💭" },
+    { "id": "ruminations", "label": "Rumination caught", "emoji": "🔁" },
+    { "id": "angerPauses", "label": "Paused before reacting", "emoji": "⏸️" }
+  ],
+  "guide": [
+    { "title": "Daydream loops", "points": [
+      "Catch it and name it: \"I am daydreaming again.\" No judgement, just noticing.",
+      "Ask what the scenario is about: admiration, love, success, freedom? That points to a real need.",
+      "Turn it into one small real step for this week with a WOOP plan.",
+      "Know your triggers (music, pacing, lying in bed) and change the setting when you notice one."
+    ] },
+    { "title": "Perfectionism and rumination", "points": [
+      "Decide what \"done\" looks like before you start: 80% and submit.",
+      "Time-box tasks and stop when the time is up.",
+      "Worry time: postpone worrying to a fixed 15 minutes a day.",
+      "Ask: \"What would I say to a friend in this situation?\""
+    ] },
+    { "title": "Sleep basics", "points": [
+      "Same wake-up time every day, weekends included.",
+      "Morning daylight, no caffeine after mid-afternoon.",
+      "Bed is for sleep; if you can't sleep after 20 minutes, get up and read until sleepy."
+    ] }
+  ],
+  "reminders": [
+    { "id": "rem.sleep", "type": "sleep", "time": "08:30", "title": "How long did you sleep?", "message": "Type the hours, e.g. 7.5" },
+    { "id": "rem.mood.day", "type": "mood", "time": "13:30", "title": "Quick mood check", "message": "One tap, that's all." },
+    { "id": "rem.log", "type": "log", "time": "20:30", "title": "Log today", "message": "Two minutes: mood, movement, time with people." },
+    { "id": "rem.win", "type": "win", "time": "21:45", "title": "One real win today?", "message": "However small. Type it here." }
+  ]
+}

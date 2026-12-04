@@ -1,0 +1,13 @@
+{
+  "name": "Health Timeline",
+  "short_name": "Health",
+  "description": "Personal health and wellbeing tracker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f1412",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
